@@ -1,0 +1,97 @@
+[
+  {
+    "name": "5 Roses Bouquet",
+    "price": "$36",
+    "photos": [49, 50, 7, 8]
+  },
+  {
+    "name": "White/Blue Bouquet",
+    "price": "$40",
+    "photos": [51, 52]
+  },
+  {
+    "name": "Round Rose Bouquet",
+    "price": "$68",
+    "photos": [5, 6]
+  },
+  {
+    "name": "Soft Pink Roses",
+    "price": "$55",
+    "photos": [12, 16]
+  },
+  {
+    "name": "Yellow Rose Bouquet",
+    "price": "$25",
+    "photos": [13, 14, 15]
+  },
+  {
+    "name": "Pink Carnation Bouquet",
+    "price": "$36",
+    "photos": [26, 27, 28]
+  },
+  {
+    "name": "Blush Garden Bouquet",
+    "price": "$36",
+    "photos": [29, 30, 31, 10]
+  },
+  {
+    "name": "Red Kraft Bouquet",
+    "price": "$50",
+    "photos": [43, 44]
+  },
+  {
+    "name": "Puppy Carnation Bouquet",
+    "price": "$45",
+    "photos": [1, 2, 3, 4]
+  },
+  {
+    "name": "Pink Rose Bouquet",
+    "price": "$36",
+    "photos": [9]
+  },
+  {
+    "name": "Peach Rose Bouquet",
+    "price": "$68",
+    "photos": [17, 18, 19]
+  },
+  {
+    "name": "Pink Daisy Bouquet",
+    "price": "$58",
+    "photos": [20, 21, 22, 23]
+  },
+  {
+    "name": "Mixed Pink Bouquet",
+    "price": "$50",
+    "photos": [24, 25, 34]
+  },
+  {
+    "name": "Large Pink Garden Bouquet",
+    "price": "$128",
+    "photos": [35, 36]
+  },
+  {
+    "name": "Rose Lily Bouquet",
+    "price": "$50",
+    "photos": [37, 38, 39, 40, 41, 42]
+  },
+  {
+    "name": "Large Light Pink Garden Bouquet",
+    "price": "$128",
+    "photos": [45, 46]
+  },
+  {
+    "name": "Blush White Bouquet",
+    "price": "$36",
+    "photos": [47, 48]
+  },
+  {
+    "name": "Pink Rose Wrap Bouquet",
+    "price": "$68",
+    "photos": [53, 54]
+  },
+  {
+    "name": "Cream Rose Bouquet",
+    "price": "$36",
+    "photos": [57, 58]
+  }
+]

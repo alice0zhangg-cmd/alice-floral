@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500" role="img" aria-label="Quiet floral study placeholder">
+  <rect width="1200" height="1500" fill="#f8f7f4"/>
+  <path d="M600 1180 C585 940 588 760 606 534" fill="none" stroke="#6f7a68" stroke-width="6" stroke-linecap="round"/>
+  <path d="M608 564 C500 516 460 418 514 344 C574 260 708 300 724 406 C734 486 688 540 608 564Z" fill="#d8d5ce"/>
+  <path d="M602 610 C740 586 840 640 858 746 C878 870 738 938 638 856 C574 802 564 700 602 610Z" fill="#e7ded8"/>
+  <path d="M592 650 C478 696 414 780 438 866 C468 978 622 964 668 858 C704 772 664 694 592 650Z" fill="#c8cfc1"/>
+  <text x="600" y="1280" text-anchor="middle" fill="#171512" opacity="0.45" font-family="Georgia, serif" font-size="54">Add images to flower/</text>
+</svg>

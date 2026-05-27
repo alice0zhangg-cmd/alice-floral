@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Alice Floral is a small floral studio in Markham offering fresh bouquets, pick-up, and delivery by request. Contact on WeChat: aaliceflower."
+    />
+    <meta
+      name="keywords"
+      content="Alice Floral, Markham florist, Markham flowers, bouquet Markham, flower bouquet, floral studio, WeChat aaliceflower"
+    />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:title" content="Alice Floral | Markham Floral Studio" />
+    <meta
+      property="og:description"
+      content="Fresh bouquets made in Markham. Pick-up available. Contact on WeChat: aaliceflower."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="./public/flower/59-img-7406.jpg" />
+    <title>Alice Floral | Markham Floral Studio</title>
+    <script>
+      tailwind = {
+        config: {
+          theme: {
+            extend: {
+              fontFamily: {
+                sans: ["Inter", "Helvetica Neue", "Arial", "sans-serif"],
+              },
+              colors: {
+                ink: "#171512",
+                quiet: "#f8f7f4",
+                clay: "#9a7768",
+                mist: "#d8d5ce",
+                leaf: "#6f7a68",
+              },
+            },
+          },
+        },
+      };
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    <link rel="stylesheet" href="./src/styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Florist",
+        "name": "Alice Floral",
+        "description": "Small floral studio in Markham offering fresh bouquets, pick-up, and delivery by request.",
+        "areaServed": "Markham, Ontario",
+        "email": "hello@alicefloral.studio",
+        "sameAs": [],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "orders",
+          "availableLanguage": ["English", "Chinese"]
+        }
+      }
+    </script>
+  </head>
+  <body class="bg-quiet text-ink antialiased">
+    <div id="root"></div>
+    <script src="./src/app.js"></script>
+  </body>
+</html>
