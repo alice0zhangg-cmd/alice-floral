@@ -483,24 +483,14 @@
         h(
           "div",
           { className: "reveal" },
-          h("h2", { className: "contact-title" }, "Contact to order or ask about availability."),
-          h(
-            "a",
-            {
-              href: "mailto:hello@alicefloral.studio?subject=Floral%20commission",
-              className: "button",
-            },
-            "Email the studio"
-          )
+          h("h2", { className: "contact-title" }, "Contact to order or ask about availability.")
         ),
         h(
           "div",
           { className: "contact-details reveal" },
           h("p", null, "Pick-up available in Markham."),
           h("p", null, "Detailed pick-up address is shared after contact."),
-          h("p", null, "Delivery may be arranged by request."),
-          h("p", null, "WeChat: aaliceflower"),
-          h("p", { className: "email-note" }, "hello@alicefloral.studio")
+          h("p", { className: "email-note" }, "WeChat: aaliceflower")
         )
       )
     );

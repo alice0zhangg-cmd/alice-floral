@@ -4,5 +4,7 @@ cursor-extract/
 .DS_Store
 downloads/
 tools/
+gh-cli/
+alice-floral-publish/
 /flower/
 public/flower/contact-sheet.jpg
